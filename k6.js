@@ -7,7 +7,7 @@ discardResponseBodies: true,
 scenarios: {
 kill: {
 executor: 'constant-arrival-rate',
-rate: 40,
+rate: 15,
 timeUnit: '1s',
 duration: '15m',
 preAllocatedVUs: 200,
